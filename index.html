@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pulse Player</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <h1>Pulse Player</h1>
+      <p class="muted">Frontend music concept</p>
+      <ul id="trackList" class="track-list"></ul>
+    </aside>
+
+    <main class="player-card">
+      <div class="album-art-wrap">
+        <img id="coverImage" alt="Album art">
+      </div>
+
+      <section class="track-meta">
+        <p id="trackTitle" class="track-title">Track Title</p>
+        <p id="trackArtist" class="track-artist">Artist</p>
+      </section>
+
+      <section class="timeline">
+        <span id="currentTime">0:00</span>
+        <input id="seekBar" type="range" min="0" max="100" value="0" step="0.1" aria-label="Seek track">
+        <span id="totalTime">0:00</span>
+      </section>
+
+      <section class="controls">
+        <button id="prevBtn" class="icon-btn" aria-label="Previous track">⏮</button>
+        <button id="playBtn" class="play-btn" aria-label="Play or pause">▶</button>
+        <button id="nextBtn" class="icon-btn" aria-label="Next track">⏭</button>
+      </section>
+
+      <section class="volume-row">
+        <label for="volumeBar">Volume</label>
+        <input id="volumeBar" type="range" min="0" max="1" value="0.7" step="0.01" aria-label="Volume">
+      </section>
+    </main>
+  </div>
+
+  <audio id="audio"></audio>
+  <script src="app.js"></script>
+</body>
+</html>
